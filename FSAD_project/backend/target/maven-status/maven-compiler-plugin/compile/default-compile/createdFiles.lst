@@ -1,0 +1,4 @@
+com\careercompass\ai\dto\ResetPasswordRequest.class
+com\careercompass\ai\repository\AssessmentRepository.class
+com\careercompass\ai\model\Assessment.class
+com\careercompass\ai\dto\GenericResponse.class
